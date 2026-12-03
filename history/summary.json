@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
-    "time": 314,
-    "timeDay": 67,
-    "timeWeek": 106,
-    "timeMonth": 136,
+    "time": 315,
+    "timeDay": 363,
+    "timeWeek": 155,
+    "timeMonth": 146,
     "timeYear": 301,
     "dailyMinutesDown": {
       "2026-01-01": 33,
@@ -27,18 +27,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/beerclub.birkscinema.co.uk.ico",
     "slug": "birks-cinema-beer-club",
     "status": "down",
-    "uptime": "65.32%",
+    "uptime": "65.28%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 164,
-    "timeDay": 50,
-    "timeWeek": 57,
+    "timeDay": 35,
+    "timeWeek": 52,
     "timeMonth": 76,
     "timeYear": 136,
     "dailyMinutesDown": {
-      "2026-12-02": 1196,
+      "2026-12-03": 1414,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -401,8 +402,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   }
 ]
